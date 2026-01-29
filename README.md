@@ -10,7 +10,7 @@ The primary code is contained within the notebook `Seq2Seq_LLM.ipynb`. It covers
 
 This experiment implements neural machine translation using the Helsinki-NLP Opus-MT models.
 
-* **Model**: Helsinki-NLP/opus-mt-en-hi (English to Hindi)
+* **Model**: Helsinki-NLP/opus-mt-en-es (English to Spanish)
 * **Methodology**: The system uses a pre-trained Transformer-based encoder-decoder architecture to translate English text into Hindi. It features an interactive loop for real-time translation testing.
 
 ### Experiment 2: Text Summarization
